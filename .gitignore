@@ -1,0 +1,28 @@
+# Büyük medya, baskı PDF ve video render çıktıları (Google Drive'da arşivlenir)
+outputs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.pdf
+*.psd
+*.ai
+*.zip
+
+# Node / Remotion
+node_modules/
+video-studio/out/
+video-studio/build/
+.remotion/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.env
+.env.local
